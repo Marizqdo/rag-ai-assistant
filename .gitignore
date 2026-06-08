@@ -1,0 +1,18 @@
+# Secretos - nunca a Git
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Entorno
+.envrc
+.tmp
+*.log
